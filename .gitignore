@@ -1,0 +1,12 @@
+# ClipTools
+node_modules/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+.harness/
+dist/
+build/
+*.log
+.venv/
+venv/

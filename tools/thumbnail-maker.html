@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thumbnail Maker - ClipTools</title>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+<header class="site-header"><div class="container nav">
+  <a class="brand" href="../index.html">ClipTools</a>
+  <nav class="nav-links"><a href="../index.html">Home</a><a href="tools.html">Tools</a></nav>
+  <div class="nav-actions"><button id="theme-toggle" class="btn">🌙</button></div>
+</div></header>
+<main class="section"><div class="container">
+  <h1>Thumbnail Maker</h1>
+  <div class="form-row"><input type="file" id="file" accept="video/*"></div>
+  <video id="vid" controls style="max-width:100%;border-radius:8px;"></video>
+  <div class="form-row" style="margin-top:12px;">
+    <label>Quality</label>
+    <select id="quality"><option value="0.92">High</option><option value="0.7">Medium</option><option value="0.5">Low</option></select>
+  </div>
+  <div class="form-row">
+    <label>Format</label>
+    <select id="fmt"><option value="image/png">PNG</option><option value="image/jpeg">JPEG</option></select>
+  </div>
+  <button id="capture" class="btn primary">Capture Frame</button>
+  <canvas id="canvas" style="display:none;"></canvas>
+  <div id="out" style="margin-top:12px;"></div>
+</div></main>
+<script src="../js/theme.js"></script>
+<script src="../js/tools/thumbnail-maker.js"></script>
+</body>
+</html>

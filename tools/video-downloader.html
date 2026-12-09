@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Video Downloader - ClipTools</title>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+<header class="site-header"><div class="container nav">
+  <a class="brand" href="../index.html">ClipTools</a>
+  <nav class="nav-links"><a href="../index.html">Home</a><a href="tools.html">Tools</a></nav>
+  <div class="nav-actions"><button id="theme-toggle" class="btn">🌙</button></div>
+</div></header>
+<main class="section"><div class="container">
+  <h1>Video Downloader</h1>
+  <p class="muted">Paste a video URL to analyze. Uses provider at configured API base.</p>
+  <div class="form-row"><input id="url" placeholder="https://..."></div>
+  <button id="analyze" class="btn primary">Analyze</button>
+  <div id="status" class="status info" style="display:none;"></div>
+  <div id="result" style="margin-top:16px;"></div>
+</div></main>
+<script src="../js/theme.js"></script>
+<script src="../js/api-client.js"></script>
+<script src="../js/tools/downloader.js"></script>
+</body>
+</html>

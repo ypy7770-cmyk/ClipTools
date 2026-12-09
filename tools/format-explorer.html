@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Format Explorer - ClipTools</title>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+<header class="site-header"><div class="container nav">
+  <a class="brand" href="../index.html">ClipTools</a>
+  <nav class="nav-links"><a href="../index.html">Home</a><a href="tools.html">Tools</a></nav>
+  <div class="nav-actions"><button id="theme-toggle" class="btn">🌙</button></div>
+</div></header>
+<main class="section"><div class="container">
+  <h1>Format Explorer</h1>
+  <div class="form-row"><input id="search" placeholder="Search..."></div>
+  <div class="form-row">
+    <select id="filter"><option value="all">All</option><option value="video">Video Only</option><option value="audio">Audio Only</option><option value="combined">Combined</option></select>
+    <select id="sort"><option value="quality">Sort by Quality</option><option value="size">Sort by Size</option></select>
+  </div>
+  <div id="list"></div>
+</div></main>
+<script src="../js/theme.js"></script>
+<script src="../js/tools/format-explorer.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ClipTools - Free Online Video Tools</title>
+<meta name="description" content="ClipTools offers free online video tools: downloader, inspector, converter, thumbnail maker, calculators and more.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/themes.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="2"/><polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/></svg>
+      ClipTools
+    </a>
+    <button id="nav-toggle" class="btn" aria-label="menu">☰</button>
+    <nav class="nav-links">
+      <a href="index.html" data-i18n="home">Home</a>
+      <a href="tools.html" data-i18n="tools">Tools</a>
+      <a href="about.html" data-i18n="about">About</a>
+      <a href="contact.html" data-i18n="contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="lang-toggle" class="btn">🌐</button>
+      <button id="theme-toggle" class="btn">🌙</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="container">
+    <h1 data-i18n="hero_title">Free Online Video Tools</h1>
+    <p data-i18n="hero_sub">Download, inspect, convert and calculate — all in your browser.</p>
+    <div class="search-box">
+      <input id="tool-search" type="text" placeholder="Search tools..." data-i18n="search">
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Tools</h2>
+    <div class="grid cols-3">
+      <a class="card tool-card" href="tools/video-downloader.html"><h3>Video Downloader</h3><p class="muted">Analyze links and download in multiple formats.</p></a>
+      <a class="card tool-card" href="tools/video-inspector.html"><h3>Video Inspector</h3><p class="muted">Inspect resolution, duration, size and aspect ratio.</p></a>
+      <a class="card tool-card" href="tools/audio-inspector.html"><h3>Audio Inspector</h3><p class="muted">Inspect audio files metadata.</p></a>
+      <a class="card tool-card" href="tools/thumbnail-maker.html"><h3>Thumbnail Maker</h3><p class="muted">Capture frames as PNG/JPEG.</p></a>
+      <a class="card tool-card" href="tools/video-converter.html"><h3>Video Converter</h3><p class="muted">Convert videos in-browser with FFmpeg.wasm.</p></a>
+      <a class="card tool-card" href="tools/video-size-calculator.html"><h3>Video Size Calculator</h3><p class="muted">Estimate file size from bitrate.</p></a>
+      <a class="card tool-card" href="tools/aspect-ratio.html"><h3>Aspect Ratio</h3><p class="muted">Calculate dimensions for any ratio.</p></a>
+      <a class="card tool-card" href="tools/format-explorer.html"><h3>Format Explorer</h3><p class="muted">Explore video/audio formats.</p></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><strong>ClipTools</strong><p class="muted">Free video tools.</p></div>
+    <div><a href="privacy.html">Privacy</a><br><a href="terms.html">Terms</a></div>
+    <div><a href="about.html">About</a><br><a href="contact.html">Contact</a></div>
+  </div>
+</footer>
+
+<script src="js/theme.js"></script>
+<script src="js/language.js"></script>
+<script src="js/navigation.js"></script>
+<script src="js/app.js"></script>
+<script src="js/api-client.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "cliptools",
+  "version": "1.0.0",
+  "description": "ClipTools - Free online video tools platform",
+  "scripts": {
+    "dev": "python3 -m http.server 8080",
+    "test": "pytest backend/tests 2>/dev/null; python3 -m pytest tests/"
+  },
+  "keywords": ["video","tools","downloader","converter"],
+  "license": "MIT"
+}

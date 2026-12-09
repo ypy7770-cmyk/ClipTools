@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aspect Ratio - ClipTools</title>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+<header class="site-header"><div class="container nav">
+  <a class="brand" href="../index.html">ClipTools</a>
+  <nav class="nav-links"><a href="../index.html">Home</a><a href="tools.html">Tools</a></nav>
+  <div class="nav-actions"><button id="theme-toggle" class="btn">🌙</button></div>
+</div></header>
+<main class="section"><div class="container">
+  <h1>Aspect Ratio Calculator</h1>
+  <div class="card" style="max-width:480px;">
+    <div class="form-row"><label>Preset</label>
+      <select id="preset">
+        <option value="16:9">16:9</option><option value="9:16">9:16</option>
+        <option value="1:1">1:1</option><option value="4:3">4:3</option>
+        <option value="21:9">21:9</option><option value="custom">Custom</option>
+      </select>
+    </div>
+    <div class="form-row"><label>Width</label><input id="w" type="number" value="1920"></div>
+    <div class="form-row"><label>Height</label><input id="h" type="number" value="1080"></div>
+    <button id="calc" class="btn primary">Compute</button>
+    <div id="result" style="margin-top:12px;"></div>
+  </div>
+</div></main>
+<script src="../js/theme.js"></script>
+<script src="../js/tools/aspect-ratio.js"></script>
+</body>
+</html>

@@ -5,13 +5,13 @@ document.addEventListener('DOMContentLoaded', () => {
   const status = document.getElementById('status');
   analyze.addEventListener('click', async () => {
     const url = urlInput.value.trim();
-    if (!url) { showStatus(status,'Enter a URL','error'); return; }
+    if (!url) { showStatus(status,'Please enter a video URL.','error'); return; }
     showStatus(status,'Analyzing...','info');
     result.innerHTML = '';
     try {
       const info = await apiGet('/api/info', {url});
       const formats = await apiGet('/api/formats', {url});
-      const title = info.title || info.raw && info.raw.title || 'Untitled';
+      const title = info.title || (info.raw && info.raw.title) || 'Untitled';
       const thumb = info.thumbnail || '';
       const channel = info.channel || '';
       const duration = info.duration || '';
@@ -33,12 +33,13 @@ document.addEventListener('DOMContentLoaded', () => {
           </div>`;
         });
       } else {
-        html += `<p class="muted">No formats returned.</p>`;
+        html += `<p class="muted">No formats returned. The video may be restricted or unavailable.</p>`;
       }
       result.innerHTML = html;
-      showStatus(status,'Done','success');
+      showStatus(status,'Analysis complete.','success');
     } catch (e) {
-      showStatus(status,'Error: '+e.message,'error');
+      showStatus(status, e.message, 'error');
+      result.innerHTML = `<div class="card"><p class="muted">The video downloader requires a working backend API. If the service is unavailable, please try again later or use the other tools that work entirely in your browser.</p></div>`;
     }
   });
 });
